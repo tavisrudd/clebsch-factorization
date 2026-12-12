@@ -1,5 +1,5 @@
 {
-  "content_sha256": "c2cfd138546f3edeab220c7518ad0951d33c8a57f24862aae8388e36dd6d9963",
+  "content_sha256": "4ccdd7cf2c609d1b8b1944c43c0236cdc2d9084485c3abaf7ec64009c7b49582",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -35,17 +35,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "0a6388a42e7f80c1f506772a916c138c6175cb2f1a9a6be53b6c81ca3a734440",
+      "sha256": "44e38dab7648007afaae4e423b7bf40210c8b5b62e5b68ef6f59328b73723df7",
       "source_blob": null
     },
     {
-      "bytes": 4350,
+      "bytes": 5761,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "c180aea1c19fd685b35f03e662b47c4f536a53e61134496ec2b3131a3302f3ff",
-      "source_blob": "2897164c6ba1fe532f5677f5e3ac6622211473ae"
+      "sha256": "ea6fa7da61c6d42744fc98deb1042eafc3fa77989dfa86c47f9773a327cffd54",
+      "source_blob": "39c66037504d03ebc149c939554a737fd5e5ede2"
     },
     {
       "bytes": 300985,
@@ -613,6 +613,114 @@
       "role": "verification",
       "sha256": "ea5e28887c323ac9872df30df9cdb077c8a04290f183a1e07b1e9567089e1fe2",
       "source_blob": "11640eb895cae570dd42af53d7d009731220ff95"
+    },
+    {
+      "bytes": 154,
+      "mode": "100644",
+      "path": "visual_proof/Makefile",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "a68fbae41fbc32e3ce7927223ef116c0f6fab0349e95c1c97954bf601c81389f",
+      "source_blob": "c5598817efe4bb181439f209b5d60717432bf6fa"
+    },
+    {
+      "bytes": 4242,
+      "mode": "100644",
+      "path": "visual_proof/build.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "60d0fa7d0a83ab2286050aea598b0a277ad1627db8a53fae447f54243b1a2b15",
+      "source_blob": "b4a8b14ebea74770ee696cc8dd4f8d2cbb714048"
+    },
+    {
+      "bytes": 89094,
+      "mode": "100644",
+      "path": "visual_proof/guide.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "93e295419ee363e1a07bbe622d96c7e6104dbca02f917b7140e966a990da66da",
+      "source_blob": "806a76ad1e00b4f00728957563546c3940347703"
+    },
+    {
+      "bytes": 68588,
+      "mode": "100644",
+      "path": "visual_proof/interactive.html",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "5daee1f5d465e2080e70bc80cdf632bb6fd952cada88ccf432960b0340288654",
+      "source_blob": "82f19e7f9a9f3a116db9fec77c86e35cbb370582"
+    },
+    {
+      "bytes": 187565,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-1.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "b402a790851c92c2350c6973d78b48a0c112a04ec52a9868a904592330a34f8e",
+      "source_blob": "f37330dbacd5fcebcde662c99a7b136f91c9afb6"
+    },
+    {
+      "bytes": 331093,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-2.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "9ec9819e0567206cc015950a40e9a14672ae566514cd7f73104473bf7d558e61",
+      "source_blob": "03b849aa2322b4a9474c528cd56894e1fdeb6b81"
+    },
+    {
+      "bytes": 274397,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-3.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "784df96d495d5a7aae40ca98340dc9400686fd291d735fc4793e191ea1c2217c",
+      "source_blob": "380112c22de5afbd5f154d930a4e27fdc7c4b0de"
+    },
+    {
+      "bytes": 369703,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-4.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "91dec6c00fb3ee9046495e228bc7af70183c37eecfe0bebe5d4e8fbe018bd865",
+      "source_blob": "41a042d1d90e5359c39f2672106d5790d53fca56"
+    },
+    {
+      "bytes": 281344,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-5.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "e2d17e3486a09974986a0404b2e421376888b6b5b016b6f12ed59e1871bd9b62",
+      "source_blob": "1d5eb17c823e8b4c5a57111f4bdfc1d4ecc0fc87"
+    },
+    {
+      "bytes": 319462,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-6.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "fa884d234d4186a0f6ae074d32e009d00d98473553bc3eb281da13c664b02de5",
+      "source_blob": "9e1f6454a3267f7f98dbcb993057ff003075b15f"
+    },
+    {
+      "bytes": 365643,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-7.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "02d1bf3f667b9e9c591aba0d8eed866947a837ccc7316d9c3f4b544716dd901c",
+      "source_blob": "a94f8b88dd7672195b6367931be67d0743c84779"
+    },
+    {
+      "bytes": 832,
+      "mode": "100644",
+      "path": "visual_proof/tools.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "bd1360a13a166d499d54d4beae399e68431013713efba5d67d1fc5a78b9cc48b",
+      "source_blob": "e25616e1e07081c50a78379f8e63e7ba5e5f149f"
     }
   ],
   "github": "tavisrudd/clebsch-factorization",
