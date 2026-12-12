@@ -1,5 +1,5 @@
 {
-  "content_sha256": "4ccdd7cf2c609d1b8b1944c43c0236cdc2d9084485c3abaf7ec64009c7b49582",
+  "content_sha256": "acbd8aacc217a5de837ca9d70159ffb0f823a1ca1554eb3eaf1f6d2ceb8eeffa",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -35,7 +35,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "44e38dab7648007afaae4e423b7bf40210c8b5b62e5b68ef6f59328b73723df7",
+      "sha256": "cc2cc11d28e14711980503bde835fabae0f696448acd1f4e2c79894d8213c914",
       "source_blob": null
     },
     {
@@ -53,8 +53,8 @@
       "path": "clebsch_factorization.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "9bc723e3a4f896f6c942a8dc9417f21b0e30f354d8b9880de48f7191bf70a432",
-      "source_blob": "478fa09d792bfb2c73b98d54a5ee381dcb101c52"
+      "sha256": "e7f5de1c73189be9fe6e1de9e7246167afb5bdbeab0b5bc72394700c8a00664b",
+      "source_blob": "05420d41f03784ceb24c6eb068680d2bbc2a6a2a"
     },
     {
       "bytes": 151925,
@@ -62,8 +62,8 @@
       "path": "clebsch_factorization.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "379bde4aefd7d08db5121035418f8bc1e72000f891b363606c0ec90adbbed5a0",
-      "source_blob": "6be9f773294565bd762e15618520b0eebea6399e"
+      "sha256": "1a09a92f106d7f3a3dbdfc0800733d3f535a9d676a697f8809c1df13fff284a9",
+      "source_blob": "f141851ebb4fc4a374bd92dc47b1aeab2fe0d35e"
     },
     {
       "bytes": 567,
@@ -530,8 +530,8 @@
       "path": "verification/evidence_fingerprint.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "a4fa836289069d347bfc6b4ecb4620fd80b9e0644ba74bb0cc66debbdfe0c4ba",
-      "source_blob": "b27ffc2f45d4545b14dac8b0c60be76237176c0b"
+      "sha256": "a1fdb96085098a04d2c024a8dd868c706cfd796bcf3e728e356c035465d43840",
+      "source_blob": "ca089bbc402fcc86ff9a1e9e8c71b111060d904a"
     },
     {
       "bytes": 4749,
@@ -593,8 +593,8 @@
       "path": "verification/statement_identity.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "6208c5f09f3e8e7f18fe8df01127438ee7948c8a17e2aae79d9bd89129ad23fd",
-      "source_blob": "16853e311e51042dcb66d3c7da776fc29f01d2a4"
+      "sha256": "df32b2f2138df3324f7ef300fd2276ca203fc2a13b5b46204ff0fdd3956c0760",
+      "source_blob": "83972daeb5d5765a9aeba314f0e9c29b95f7e79a"
     },
     {
       "bytes": 12394,
