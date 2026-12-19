@@ -2134,12 +2134,10 @@ argument.  Appendices B, C, E, and F record \(H_3\) refinements that use a
 chosen \(A_4\)-structure; Appendix D compares the arithmetic marker data of
 all three configurations.  No canonical identification of the depth plane
 with the relative-cubic plane is asserted.
-Appendix G gives the verification architecture for all statements.
 The optional finite refinements in Appendices B, D, and F are explicitly
 computer-assisted propositions: their concise tables are article-level
-outputs, while the complete machine-readable inputs, deterministic
-algorithms, checksums, and independent replays are the stable supplement
-listed in Appendix G.  They are not presented as unaided human proofs.
+outputs, and Appendix~\ref{sec:verification} points to the inputs, programs
+and independent replays.  They are not presented as unaided human proofs.
 
 \section{Detector calculations for uniform exclusion}
 \label{app:modular-detectors}
@@ -3351,7 +3349,7 @@ ranks, kernel line, rank-one pencil member, contraction matrix, and
 flattening census are exact finite linear algebra in the
 \path{verification/evidence/relative_cubic_depth.json} bundle, generated
 by \path{relative_cubic_depth.py} and checked by its independent replay.
-The fingerprint in Appendix G fixes all three files and their exact inputs.
+The evidence manifest in Appendix~\ref{sec:verification} fixes all three files.
 
 \begin{proof}
 Exact invariant and commutator calculations give
@@ -3390,185 +3388,27 @@ residual-line flag of Remark~\ref{rem:cubic-target-flag} is internal to
 the depth plane and supplies no missing map.
 \end{remark}
 
-\section{Verification architecture}
+\section{Verification}
 \label{sec:verification}
 
-Table~\ref{tab:verification} separates the mathematical arguments from
-their exact finite inputs.  Here ``certificate'' means a deterministic
-calculation over a prime field, checked against a canonical JSON output
-and a SHA-256 manifest; an independent replay uses a separate
-implementation.  ``Lean'' means that the stated implication is
-checked by the Lean kernel.  Neither term replaces the cited
-identification of the classical groups or configurations.
-
-\begin{table}[ht]
-\centering
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.24\textwidth}
-                    >{\raggedright\arraybackslash}p{0.32\textwidth}
-                    >{\raggedright\arraybackslash}p{0.34\textwidth}@{}}
-\toprule
-Result & Proof in the text or classical input & Exact evidence \\
-\midrule
-Matching-secant quotient
-& unique conic divisibility and the four-endpoint switch
-& none \\
-Balanced-orbit completeness
-& projective--trade bridge, Faber tame subgroups, targeted linear
-  detectors, root-defect injection, and Steinberg/Fischer tests
-& structural Lean corroboration and a \(q=9\) replay; neither replaces the
-  all-field detector proofs in Appendix~\ref{app:modular-detectors} \\
-Ranks and the middle Fischer layer
-& affine cocycle, irreducible Fischer modules; Edge--Dye configurations
-& quotient matrices as cross-checks; all edge-selected alternating cycles
-  and independent Dickson replay \\
-Balanced sheets and cubic orientation
-& Propositions~\ref{prop:radical-hadamard} and
-  \ref{prop:modular-sheet-mechanism};
-  Lemma~\ref{lem:hyperplane-square}; maximal-isotropic quotient duality
-& finite moments and ranks as cross-checks; kernel-checked
-  hyperplane-square implication; Gorenstein replay \\
-Fixed-line ambiguity and Chow rigidity
-& invariant-space dimensions, subgroup normalizers, unique block systems,
-  and radial translation
-& structural Lean gate for the radial-translation implications; the
-  coalescence-point square rank is outside the theorem \\
-Six-profile reconstruction
-& subgroup marks, orbit--stabilizer, and the three-ray lemmas
-& profile rows and replay; decorated-parent bijection \\
-Modular depth and the Tate plane
-& projectivity, fixed-point exactness, and standard modular-module input
-& invariant, coinvariant, and depth calculations with replay \\
-Arithmetic splitting and gluing
-& displayed root calculations; cited subgroup identifications
-& Lean gate and normalized certificate/replay \\
-\bottomrule
-\end{tabular}
-\caption{Proof modes for the principal results.}
-\label{tab:verification}
-\end{table}
-
-The claim-by-claim map is
-\path{verification/trust_manifest.json}; the exact statement
-identity is \path{verification/statement_identity.json}.  From the root
-of the archival source, the aggregate entry point is
-\begin{verbatim}
-python3 verification/verify_release.py
-\end{verbatim}
-It checks the statement identity and all admitted checksum manifests, runs
-the admitted primary checks and independent replays, elaborates the
-structural, arithmetic-gluing, Hilbert-symmetry, and
-hyperplane-square Lean gates, and rebuilds this manuscript with the pinned
-manuscript Nix environment and build checker.
-
-The file
+Exact computation enters the proofs only of
+Theorem~\ref{thm:six-profile-reconstruction},
+Proposition~\ref{prop:modular-depth-quotient},
+Theorem~\ref{thm:rank-three-arithmetic-gluing},
+Proposition~\ref{prop:relative-cubic-tate-plane} and their consequences, where
+it is named.  These are trusted runs, each with an independent replay; elsewhere
+computation is a cross-check.  Lean checks structural implications and the
+displayed arithmetic data.  It does not check the all-field detector proofs of
+Appendix~\ref{app:modular-detectors}, the completeness of the \(660\)-element
+coset and word certificates, or the cited identifications of the classical
+groups.  The file \path{verification/README.md} in the
+\href{https://github.com/tavisrudd/clebsch-factorization}{paper repository}
+gives the evidence for each result, and
+\texttt{python3 verification/verify\_release.py} replays it.  The evidence files
+are listed in \path{verification/SHA256SUMS}, whose SHA-256 is
 \begin{center}
-\small\path{verification/evidence_fingerprint.json}
+\small\texttt{d66bb89186d6e19eb9354fe78254ac8a6424048f1de756eee4b2235ff8cba616}.
 \end{center}
-records the hashes of the manuscript source, statement identity,
-verification scripts, documentation, and evidence manifests. It also
-records the replay commands, the Lean gates and their project-local
-imports, and the versions of Python, Lean, and Mathlib used for verification.
-A successful replay ends with
-\begin{center}
-\texttt{clebsch factorization release: CHECK OK}.
-\end{center}
-
-The structural gate
-\begin{center}
-\small\texttt{RelativeConicArcs.Gates.}\\[-2pt]
-\texttt{ClebschPaperIIStructural}
-\end{center}
-follows the proof spine from the projective pullback through the concrete
-finite-root and outer-defect abstractions, the divided-power detectors, and
-the affine contraction, to the rank-three endpoint.  The all-field
-representation and subgroup assertions in
-Appendix~\ref{app:modular-detectors} remain human proofs.  Its twenty-nine
-audited terminals include the derived fused
-\(q=5\) exclusion and point-stabilizer uniqueness certificates for the
-\(B_3/\F_7\) and \(H_3/\F_{11}\) matchings.  The \(H_3\) uniqueness check
-uses twelve explicit point-stabilizer witnesses per sheet, not a matching
-census.  The same gate imports
-\begin{center}
-\small\texttt{ClebschFixedLineRadialTranslation}.
-\end{center}
-The exact terminals are
-\begin{center}\small
-\texttt{annihilates\_hadamardSquare\_iff\_}\\[-2pt]
-\texttt{eq\_sheetSignLine\_of\_noncoalescent}
-and
-\path{card_nonmatchingNoncoalescentParameters}.
-\end{center}
-They check the table-free Radical--Hadamard inheritance and the exact
-\(q-2\) count after removing the matching and coalescence parameters.
-The inheritance is derived, not assumed: the evaluation space is presented as
-the parameter-independent top space together with the constant function and
-the radial level, the two radial levels at parameters with nonzero outer
-constant span the same line, and the three Radical--Hadamard hypotheses are
-therefore imposed only at the reference parameter.  The gate terminal
-\path{evaluationSpace_eq_reference} records that step.  Identifying the
-geometric evaluation spaces with this presentation remains a human input.
-The invariant-space, stabilizer, block-system, and unique-Chow-point
-arguments remain human and classical inputs.  Steinberg, Doty--Henke, and
-modular Hermite reciprocity supply the cited representation-theoretic
-interfaces; the printed tilting, root-defect, and contraction arguments
-prove the detector consequences.  Faber supplies the abstract tame subgroup
-types, while Dickson--Giudici enters only in the later exact-order
-maximal-overgroup step.  These are classical inputs rather than consequences
-of the Lean gate.
-
-The largest formal component is the gate
-\begin{center}
-\small\texttt{RelativeConicArcs.Gates.}\\[-2pt]
-\texttt{ClebschArithmeticGluing}.
-\end{center}
-Its twenty-three terminals check the displayed roots, matching involutions, projective
-orders, determinant halves, the $A_3/B_3$ orbit calculations, and the
-split--fused conclusion.  For $H_3$, Lean checks the normalized
-certificate rows, intersections, determinant classes, the $11+11$
-signature split, and the shape of the bounded generation words.
-Evaluation and completeness of the $660$-element coset and word
-certificates remain exact generator/replay obligations.  The classical
-names $S_4,A_4,A_5$, and $\operatorname{PSL}_2(11)$ are cited inputs:
-no group name is inferred from an order.
-
-The separate structural gate
-\begin{center}
-\small\texttt{RelativeConicArcs.Gates.}\\[-2pt]
-\texttt{ClebschHilbertSymmetry}
-\end{center}
-retains an independent check of the Hilbert arithmetic: a symmetric
-finite Hilbert function of total length \(2q\) whose first values are
-\(1,q-1,q-1\) has socle degree three and final value one.  The
-Gorenstein proof does not use this implication; it obtains the perfect
-degree-\(1\)-by-degree-\(2\) pairing directly from maximal isotropy.
-
-The other computations are used only at the points shown in
-Table~\ref{tab:verification}.  The matching-module bundle supplies the
-three finite quotient ranks and cross-checks the moment data.  The
-\(H_3\)-equivariant-rank bundle checks the Sylow-normalizer weights,
-\(A_5\)-fixed dimensions, sheet membership, and the top witness.  The
-small-field trade bundle exhausts \(q=9\); its larger-field rows are
-cross-checks only.  The shared-radial bundle
-reconstructs every edge-selected pair, its alternating cycle, and its
-deepest trace; an independent replay starts from the Dickson recurrence.
-The balanced-sheet bundle independently reconstructs the
-permutation-module conclusions, while the Gorenstein bundle checks the
-ideals, deletion ranks, socles, and resolutions.  The profile-incidence
-bundle computes one row per double coset; the decorated-parent bundle
-identifies a singleton matching with its parent; the
-relative-cubic-depth bundle computes the modular and Tate rank patterns;
-and the arithmetic-gluing gate checks the normalized splitting data.
-All use exact prime-field arithmetic.  The balanced-orbit classification
-uses no field census: its executable component checks the local formulas
-after the human modular identifications.  The general divisibility theorem,
-radical--Hadamard and hyperplane-square lemmas, modular-permutation
-mechanism, three-ray cubic lemma, and mass-zero factorization are proved in
-the text.
-
-This verification surface proves only the three marked configurations
-defined here.  It does not supply an all-characteristic construction or a
-canonical map from the relative-cubic Tate plane to the depth plane.
 
 \section*{AI assistance disclosure}
 

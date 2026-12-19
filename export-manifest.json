@@ -1,5 +1,5 @@
 {
-  "content_sha256": "def6354794ddc4008d2673e6de93d4698a89d54b407bd259e92615bc74bf3c72",
+  "content_sha256": "45088b5fb56dede8c86d1f5732d1d61133c6ce2c732f3af9c2f1dc7e9002e24f",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -43,7 +43,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "413ccb4a08bcdc6fd31bebc249be56568c351029ed929835fa7ec581e621931f",
+      "sha256": "382440808674164be5d7dadea30c68175463b72fa6f12758377db78913e3b866",
       "source_blob": null
     },
     {
@@ -56,22 +56,22 @@
       "source_blob": "5bba7a5c2e2f5e9caa590f8dc62ea8a15cc77974"
     },
     {
-      "bytes": 299977,
+      "bytes": 289642,
       "mode": "100644",
       "path": "clebsch_factorization.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "76d66103e0d3db1a326ad90084db70383a343b6b5a58923f05790d0a83489a24",
-      "source_blob": "93fd6f8fef140a93155323ed5374c9293b343aaf"
+      "sha256": "a01368993eef143c4465ac2cdba3ea6c1385c523685e52146273f088d6a9849e",
+      "source_blob": "5e9a2e3a666723b79e0363f5425d2d3c38620d71"
     },
     {
-      "bytes": 151545,
+      "bytes": 143751,
       "mode": "100644",
       "path": "clebsch_factorization.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "29be2260493ee003b0254e4501c3e1b3ccdb5231da67bd2bc20e24e9ba4513ff",
-      "source_blob": "848350f1a51edf573f4a394855f6d95442d384bc"
+      "sha256": "6aea70f075ba5ac87ce59524ffa9c7ee296cac99cb9ddf1896b53d286da6facd",
+      "source_blob": "1ef32012dd64f143a8c484ca7a151afc59a1fc29"
     },
     {
       "bytes": 567,
@@ -92,31 +92,40 @@
       "source_blob": "d714db96732ee20b4e8d7687b70c871458326634"
     },
     {
-      "bytes": 119297,
+      "bytes": 118635,
       "mode": "100644",
       "path": "notation/symbols.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "80fdae295e179f596debd4f92d351150b67612052b99e7bc149d1c13cc7612c1",
-      "source_blob": "407218872076cd9be7f76a244d1a39f352ece481"
+      "sha256": "8c1122822131115ea37583080ddde0680570618c184a0061de5f29cf55b64356",
+      "source_blob": "614ce4fe98f0f12a58b767be44183b5ee5464f62"
     },
     {
-      "bytes": 3618,
+      "bytes": 11932,
       "mode": "100644",
       "path": "verification/README.md",
       "rewrites": [],
       "role": "verification",
-      "sha256": "dea9df104e624cd69d53ae0d35e3ecefc06fbda54474bcf5f2180df69b921bbb",
-      "source_blob": "cf5fdacb8ca002a114ab3c87d0e06c519be4a65b"
+      "sha256": "86a77dedd41a8bf17d5a6ae2544dd175e09cba4789df5ef400de1a6e2dce5b39",
+      "source_blob": "62b90c99ad83e258670ec1b5017e5285af42b7e2"
     },
     {
-      "bytes": 4765,
+      "bytes": 5842,
+      "mode": "100644",
+      "path": "verification/SHA256SUMS",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "d66bb89186d6e19eb9354fe78254ac8a6424048f1de756eee4b2235ff8cba616",
+      "source_blob": "eb23c432e22b2eb03cf76c5e87aeaa32f2c2ab52"
+    },
+    {
+      "bytes": 5793,
       "mode": "100644",
       "path": "verification/check_manuscript_build.py",
       "rewrites": [],
       "role": "verification",
-      "sha256": "f8e9beb7ad5653f5354027d210b09ab64709f5aed3a62c7448aa92cf6fe2adcd",
-      "source_blob": "a50611b30ca04aeab3ff9fc262be32a650e9c32b"
+      "sha256": "38a0f172542b97c26c006a6602b0385eaf02d2f617f7ca7d33073c75cb5b24c8",
+      "source_blob": "7929d2dec533a2562701fe5195c020f064356f93"
     },
     {
       "bytes": 6781,
@@ -547,8 +556,8 @@
       "path": "verification/evidence_fingerprint.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "6d484ce4d39ca244e78182d0462787cc4aaf2eae46b1a1859a3914a29344b69c",
-      "source_blob": "09397d430b73e5e633aa660a3650a9cdb991c74a"
+      "sha256": "2279a568b9b9f63cc53bae91ea2bc89cb15f8b08bfea9d3309511d74f4e5936c",
+      "source_blob": "dd601c526da9b79234be251bdb991b3f27ca13fa"
     },
     {
       "bytes": 4749,
@@ -610,8 +619,8 @@
       "path": "verification/statement_identity.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "da0062c0eefaa41938aa63666d88da09353fc264e875aae8a12da1505283f469",
-      "source_blob": "24ade37359effbd9f196bc72a20ce36e9ee64fd0"
+      "sha256": "bde1dc3849c1836d1998737c07645d5283b9070497a6f410952c579caa5c7a1e",
+      "source_blob": "b9ac75970e209701c47d43a29ca895ed3a909389"
     },
     {
       "bytes": 12394,

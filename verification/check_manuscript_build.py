@@ -29,6 +29,7 @@ subset tags, so a toolchain change moves the bytes even with the epoch pinned.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import os
 import re
 import shutil
@@ -40,7 +41,8 @@ from pathlib import Path
 PAPER = Path(__file__).resolve().parents[1]
 SOURCE = "clebsch_factorization.tex"
 TRACKED_PDF = PAPER / "clebsch_factorization.pdf"
-EXPECTED_PAGES = 47
+EVIDENCE_MANIFEST = PAPER / "verification" / "SHA256SUMS"
+EXPECTED_PAGES = 45
 # 2026-01-01T00:00:00Z. Fixed so that independent builds of one source agree.
 DETERMINISTIC_EPOCH = "1767225600"
 
@@ -61,6 +63,24 @@ def deterministic_environment() -> dict[str, str]:
     environment["SOURCE_DATE_EPOCH"] = DETERMINISTIC_EPOCH
     environment["FORCE_SOURCE_DATE"] = "1"
     return environment
+
+
+def check_evidence_hash() -> None:
+    """Require the paper to print the hash of an evidence manifest that holds."""
+    for line in EVIDENCE_MANIFEST.read_text(encoding="utf-8").splitlines():
+        recorded, name = line.split(maxsplit=1)
+        if Path(name).suffix in {".tex", ".pdf", ".bib"}:
+            fail(f"the evidence manifest lists a manuscript file: {name}")
+        path = PAPER / name
+        if not path.is_file():
+            fail(f"evidence file is missing: {name}")
+        if hashlib.sha256(path.read_bytes()).hexdigest() != recorded:
+            fail(f"{name} differs from the evidence manifest")
+    expected = hashlib.sha256(EVIDENCE_MANIFEST.read_bytes()).hexdigest()
+    text = (PAPER / SOURCE).read_text(encoding="utf-8")
+    printed = re.findall(r"\\texttt\{([0-9a-f]{64})\}", text)
+    if printed != [expected]:
+        fail(f"the paper prints {printed}, but the evidence manifest is {expected}")
 
 
 def build_pdf(build_root: Path) -> bytes:
@@ -105,6 +125,7 @@ def main() -> int:
     )
     args = parser.parse_args()
 
+    check_evidence_hash()
     with tempfile.TemporaryDirectory(prefix="clebsch-factorization-build-") as scratch:
         rebuilt = build_pdf(Path(scratch))
 
