@@ -1,6 +1,6 @@
 {
   "schema": "clebsch-factorization-evidence-fingerprint-v3",
-  "python": "3.14.6",
+  "python": "3.13.18",
   "lean_toolchain": "leanprover/lean4:v4.32.0-rc1",
   "mathlib_revision": "571b8a8e54219b4d393f75f4b8653fac08197fcc",
   "environment_sha256": {
@@ -11,11 +11,11 @@
   "trust_manifest_sha256": "62cc17ce3810db416532c5520026f2109e608c5839383e05a57478c672400955",
   "runner_sha256": "b7cec64bdfdc4cd659f21ad0023981ec81bae61f19354a1dd72c64a8ea46dac1",
   "review_sources_sha256": {
-    "manuscript": "6aea70f075ba5ac87ce59524ffa9c7ee296cac99cb9ddf1896b53d286da6facd",
-    "statement_identity": "bde1dc3849c1836d1998737c07645d5283b9070497a6f410952c579caa5c7a1e",
+    "manuscript": "69c29ad1ae52f4e61e5da087a166084eb2479de63dab25c4f10d1c680c034243",
+    "statement_identity": "4509fc949c3d261ab44ef658c2a99a56af7d43b2acaf2ab1333f1473c415101a",
     "statement_extractor": "902ba1d31789d308d74b9e97252004ec55a8de79e5d8432773d4ccf64756d5db",
     "release_boundary_checker": "b98529574a5b526363dd454a9da49a9a92312bed5ce3685a7058edf63cc3593a",
-    "manuscript_checker": "38a0f172542b97c26c006a6602b0385eaf02d2f617f7ca7d33073c75cb5b24c8",
+    "manuscript_checker": "06a34fa81502654bf9bfca60c3ecfe16a45c8295c3d56084a280531e4ba01607",
     "paper_flake_nix": "8c6e68012ee70585c3df5d4fdf7bd4dd3565c89ff019158545026ff230cd6cff",
     "paper_flake_lock": "9ae203c10f2e27ff1a11363a02ac43747d9766f8f17c975b5d825ed480d120cc",
     "paper_readme": "5ac743f98211f97fe192b6d596f62664c97eba17f84a35ee8cf1717eaae75070",
